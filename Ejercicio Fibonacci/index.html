@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Planificador de Ahorro con Fibonacci</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Tipografía de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- =========================
+            ENCABEZADO
+        ========================= -->
+
+        <header>
+
+            <h1>Planificador de Ahorro con Fibonacci</h1>
+
+            <p>
+                Simulador interactivo que utiliza la serie Fibonacci
+                para calcular un sistema de ahorro progresivo aplicado
+                a un problema real.
+            </p>
+
+        </header>
+
+        <!-- =========================
+            SECCIONES INFORMATIVAS
+        ========================= -->
+
+        <div class="grid">
+
+            <!-- CONTEXTO DEL PROBLEMA -->
+
+            <section class="card">
+
+                <h2>Problema Real</h2>
+
+                <p>
+                    Muchas personas desean ahorrar dinero de manera organizada,
+                    pero les resulta difícil mantener un sistema constante.
+                    Este proyecto utiliza la serie Fibonacci para aumentar
+                    gradualmente el ahorro mensual y crear un crecimiento
+                    financiero progresivo.
+                </p>
+
+            </section>
+
+            <!-- EXPLICACIÓN DEL ALGORITMO -->
+
+            <section class="card">
+
+                <h2>¿Cómo funciona Fibonacci?</h2>
+
+                <p>
+                    La serie Fibonacci es una secuencia matemática donde
+                    cada número se obtiene sumando los dos números anteriores.
+                </p>
+
+                <br>
+
+                <p>
+                    Ejemplo:
+                </p>
+
+                <br>
+
+                <p>
+                    1, 1, 2, 3, 5, 8, 13...
+                </p>
+
+                <br>
+
+                <p>
+                    En esta aplicación, cada número representa el monto
+                    ahorrado durante un mes.
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- =========================
+            FORMULARIO
+        ========================= -->
+
+        <section class="card">
+
+            <h2>Calculadora de ahorro</h2>
+
+            <br>
+
+            <form>
+
+                <div class="input-group">
+
+                    <label for="meses">
+                        Cantidad de meses
+                    </label>
+
+                    <input
+                        type="number"
+                        id="meses"
+                        placeholder="Ejemplo: 8"
+                    >
+
+                </div>
+
+                <button type="button" id="btnCalcular">
+                    Calcular ahorro
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- RESULTADOS -->
+
+        <div class="resultados" id="resultado"></div>
+
+        <!-- =========================
+            CONCLUSIÓN
+        ========================= -->
+
+        <section class="card" style="margin-top: 30px;">
+
+            <h2>Conclusión</h2>
+
+            <p>
+                La matemática puede aplicarse para resolver problemas
+                financieros reales. La serie Fibonacci permite crear
+                estrategias de ahorro progresivo fáciles de entender
+                y aplicar en la vida cotidiana.
+            </p>
+
+        </section>
+
+        <!-- =========================
+            FOOTER
+        ========================= -->
+
+        <footer>
+
+            <p>
+                Proyecto desarrollado con HTML, CSS y JavaScript.
+            </p>
+
+            <a href="#">
+                Repositorio GitHub
+            </a>
+
+            <a href="#">
+                Página publicada
+            </a>
+
+        </footer>
+
+    </div>
+
+    <script src="./javascript/script.js"></script>
+
+</body>
+</html>

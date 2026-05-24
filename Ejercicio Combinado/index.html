@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fibonacci y Números Primos</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- =========================
+            ENCABEZADO
+        ========================= -->
+
+        <header>
+
+            <h1>Fibonacci y Números Primos</h1>
+
+            <p>
+                Aplicación interactiva que genera la secuencia Fibonacci
+                y detecta cuáles números de la secuencia también son números primos.
+            </p>
+
+        </header>
+
+        <!-- =========================
+            INFORMACIÓN
+        ========================= -->
+
+        <div class="grid">
+
+            <!-- CONTEXTO -->
+
+            <section class="card">
+
+                <h2>Problema Real</h2>
+
+                <p>
+                    Los patrones matemáticos aparecen constantemente
+                    en la informática y en la naturaleza. Este proyecto
+                    combina la serie Fibonacci y los números primos
+                    para analizar valores especiales dentro de una secuencia.
+                </p>
+
+            </section>
+
+            <!-- ALGORITMO -->
+
+            <section class="card">
+
+                <h2>¿Cómo funciona el algoritmo?</h2>
+
+                <p>
+                    Primero se genera la secuencia Fibonacci utilizando
+                    un ciclo y variables simples.
+                </p>
+
+                <br>
+
+                <p>
+                    Después, cada número obtenido es analizado para
+                    verificar si tiene únicamente dos divisores exactos,
+                    condición necesaria para ser un número primo.
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- =========================
+            FORMULARIO
+        ========================= -->
+
+        <section class="card">
+
+            <h2>Generador de secuencia</h2>
+
+            <br>
+
+            <form>
+
+                <div class="input-group">
+
+                    <label for="cantidad">
+                        Cantidad de términos
+                    </label>
+
+                    <input
+                        type="number"
+                        id="cantidad"
+                        placeholder="Ejemplo: 10"
+                    >
+
+                </div>
+
+                <button type="button" id="btnGenerar">
+                    Generar secuencia
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- RESULTADOS -->
+
+        <div class="resultados" id="resultado"></div>
+
+        <!-- =========================
+            CONCLUSIÓN
+        ========================= -->
+
+        <section class="card" style="margin-top: 30px;">
+
+            <h2>Conclusión</h2>
+
+            <p>
+                La combinación entre Fibonacci y números primos
+                demuestra cómo diferentes conceptos matemáticos
+                pueden relacionarse para resolver problemas y analizar
+                patrones importantes en informática y ciencia.
+            </p>
+
+        </section>
+
+        <!-- =========================
+            FOOTER
+        ========================= -->
+
+        <footer>
+
+            <p>
+                Proyecto desarrollado con HTML, CSS y JavaScript.
+            </p>
+
+            <a href="#">
+                Repositorio GitHub
+            </a>
+
+            <a href="#">
+                Página publicada
+            </a>
+
+        </footer>
+
+    </div>
+
+    <script src="./javascript/script.js"></script>
+
+</body>
+</html>

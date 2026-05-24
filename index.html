@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desafío Fibonacci y Números Primos</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* =========================
+        VARIABLES GLOBALES
+        ========================= */
+
+        :root{
+
+            --bg: #0b1120;
+
+            --card: rgba(15, 23, 42, 0.88);
+
+            --primary: #8b5cf6;
+
+            --secondary: #06b6d4;
+
+            --text: #f8fafc;
+
+            --text-soft: #94a3b8;
+
+            --border: rgba(255,255,255,0.08);
+
+            --gradient-primary:
+            linear-gradient(135deg, #8b5cf6, #06b6d4);
+
+            --gradient-card:
+            linear-gradient(
+                145deg,
+                rgba(30,41,59,0.95),
+                rgba(15,23,42,0.95)
+            );
+
+        }
+
+        /* =========================
+        RESET GENERAL
+        ========================= */
+
+        *{
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+        }
+
+        body{
+
+            font-family: 'Inter', sans-serif;
+
+            background:
+            radial-gradient(circle at top left, #312e81, transparent 30%),
+            radial-gradient(circle at bottom right, #0f766e, transparent 30%),
+            var(--bg);
+
+            color: var(--text);
+
+            min-height: 100vh;
+        }
+
+        /* =========================
+        CONTENEDOR
+        ========================= */
+
+        .container{
+
+            width: 90%;
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            padding: 50px 20px;
+        }
+
+        /* =========================
+        HEADER
+        ========================= */
+
+        header{
+
+            text-align: center;
+
+            margin-bottom: 60px;
+        }
+
+        header h1{
+
+            font-size: 3.2rem;
+
+            margin-bottom: 20px;
+
+            background: var(--gradient-primary);
+
+            -webkit-background-clip: text;
+
+            background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+        }
+
+        header p{
+
+            color: var(--text-soft);
+
+            max-width: 750px;
+
+            margin: auto;
+
+            line-height: 1.8;
+
+            font-size: 1.1rem;
+        }
+
+        /* =========================
+        GRID DE EJERCICIOS
+        ========================= */
+
+        .grid{
+
+            display: grid;
+
+            grid-template-columns: repeat(3,1fr);
+
+            gap: 25px;
+        }
+
+        /* =========================
+        TARJETAS
+        ========================= */
+
+        .card{
+
+            background: var(--gradient-card);
+
+            border: 1px solid var(--border);
+
+            border-radius: 24px;
+
+            padding: 30px;
+
+            transition: .3s ease;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+        }
+
+        .card:hover{
+
+            transform: translateY(-6px);
+        }
+
+        .card h2{
+
+            margin-bottom: 15px;
+
+            font-size: 1.5rem;
+        }
+
+        .card p{
+
+            color: var(--text-soft);
+
+            line-height: 1.8;
+
+            margin-bottom: 25px;
+        }
+
+        /* =========================
+        BOTONES
+        ========================= */
+
+        .btn{
+
+            display: inline-block;
+
+            background: var(--gradient-primary);
+
+            color: white;
+
+            text-decoration: none;
+
+            padding: 14px 22px;
+
+            border-radius: 14px;
+
+            font-weight: 600;
+
+            transition: .3s ease;
+        }
+
+        .btn:hover{
+
+            transform: scale(1.03);
+
+            opacity: .95;
+        }
+
+        /* =========================
+        FOOTER
+        ========================= */
+
+        footer{
+
+            margin-top: 70px;
+
+            text-align: center;
+
+            border-top: 1px solid rgba(255,255,255,0.08);
+
+            padding-top: 30px;
+        }
+
+        footer p{
+
+            color: var(--text-soft);
+
+            line-height: 1.8;
+        }
+
+        /* =========================
+        RESPONSIVE TABLET
+        ========================= */
+
+        @media(max-width: 992px){
+
+            .grid{
+
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        /* =========================
+        RESPONSIVE CELULAR
+        ========================= */
+
+        @media(max-width: 600px){
+
+            header h1{
+
+                font-size: 2.2rem;
+            }
+
+            .card{
+
+                padding: 22px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- =========================
+            ENCABEZADO
+        ========================= -->
+
+        <header>
+
+            <h1>
+                Desafío Fibonacci y Números Primos
+            </h1>
+
+            <p>
+                Colección de aplicaciones web interactivas desarrolladas
+                con HTML, CSS y JavaScript aplicando la serie Fibonacci
+                y los números primos a problemas del mundo real.
+            </p>
+
+        </header>
+
+        <!-- =========================
+            EJERCICIOS
+        ========================= -->
+
+        <div class="grid">
+
+            <!-- EJERCICIO FIBONACCI -->
+
+            <section class="card">
+
+                <h2>
+                    Ahorro con Fibonacci
+                </h2>
+
+                <p>
+                    Simulador de ahorro progresivo utilizando
+                    la serie Fibonacci para calcular el crecimiento
+                    del ahorro mensual.
+                </p>
+
+                <a
+                    href="Ejercicio Fibonacci/index.html"
+                    class="btn"
+                >
+                    Ver ejercicio
+                </a>
+
+            </section>
+
+            <!-- EJERCICIO PRIMOS -->
+
+            <section class="card">
+
+                <h2>
+                    Validador de Códigos
+                </h2>
+
+                <p>
+                    Aplicación que verifica si un número
+                    es primo y analiza su nivel básico
+                    de seguridad.
+                </p>
+
+                <a
+                    href="Ejercicio N Primos/index.html"
+                    class="btn"
+                >
+                    Ver ejercicio
+                </a>
+
+            </section>
+
+            <!-- EJERCICIO COMBINADO -->
+
+            <section class="card">
+
+                <h2>
+                    Fibonacci y Primos
+                </h2>
+
+                <p>
+                    Generador de secuencia Fibonacci que
+                    detecta cuáles valores también
+                    son números primos.
+                </p>
+
+                <a
+                    href="Fibonacci y Primos/index.html"
+                    class="btn"
+                >
+                    Ver ejercicio
+                </a>
+
+            </section>
+
+        </div>
+
+        <!-- =========================
+            FOOTER
+        ========================= -->
+
+        <footer>
+
+            <p>
+                Proyecto desarrollado para el desafío web
+                de Fibonacci y números primos utilizando
+                HTML, CSS y JavaScript.
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
